@@ -1,13 +1,58 @@
+# Labels used by the page itself (navigation, headings, field names).
+# info.de.yaml holds the German version of these and of all text below;
+# any key it leaves out falls back to this file.
+ui:
+  nav_home: "Home"
+  nav_about: "About"
+  nav_resume: "Resume"
+  nav_skills: "Skills"
+  nav_portfolio: "Portfolio"
+  hero_prefix: "I am a"
+  about_title: "About"
+  birthday: "Birthday"
+  phone: "Phone"
+  city: "City"
+  age: "Age"
+  degree: "Degree"
+  email: "Email"
+  resume_title: "Resume"
+  view_cv: "View CV"
+  summary: "Summary"
+  academic_experience: "Academic Experience"
+  industry_experience: "Industry Experience"
+  education: "Education"
+  specialization: "with specialization in"
+  further_projects: "Further Projects"
+  certifications: "Certifications"
+  skills_title: "Skills"
+  skills_intro: "Highlighting the core technical competencies and expertise."
+  languages: "Languages"
+  portfolio_title: "Portfolio"
+  filter_all: "All"
+  filter_projects: "Projects"
+  filter_content: "Content"
+  image_soon: "Image coming soon"
+  open_link: "Go to..."
+
 about_me:
-  - Hello, I am Jayesh Santosh Tawade, a passionate data engineer and AI enthusiast with a Master’s degree in Embedded Systems Engineering specializing in Artificial Intelligence. My journey has been shaped by diverse experiences, including working as a Research Associate at the University of Regensburg and contributing as an Embedded Systems Engineer at Goodbot.
-  - I thrive on solving complex challenges, such as designing data pipelines, developing machine learning models and deploying scalable solutions. My projects have ranged from stabilizing robotic actions to predictive modeling for disaster management and sentiment analysis for stock market forecasting. I am also deeply committed to honing my problem-solving skills by regularly tackling data structure and algorithm (DSA) challenges and staying updated on advancements in technology.
-  - Beyond my professional pursuits, I love watching anime, reading manga,\ and listening to music and thought-provoking podcasts. I am passionate about conversations about space and time. I find working out to be a great way to stay active and focused. These interests fuel my creativity and help me approach challenges with a fresh perspective.
+  - Hello, I am Jayesh Santosh Tawade, a Research Associate in human robot collaboration at the Chair of Artificial Intelligence in IT Security, University of Regensburg, since September 2024. I hold a Master’s degree in Embedded Systems Engineering from Albert Ludwigs Universität Freiburg, specializing in Artificial Intelligence.
+  - My research is on the collaboration of multiple robots with multiple humans. I am extending uncertainty aware safety fields from one robot to teams of humans and robots (AURA sharing), and I set up the chair's robot lab with three UR7e arms. I also teach Collaborative Robotics and Object Oriented Programming and supervise Bachelor and Master students.
+  - Beyond my professional pursuits, I love watching anime, reading manga, and listening to music and thought-provoking podcasts. I am passionate about conversations about space and time. I find working out to be a great way to stay active and focused. These interests fuel my creativity and help me approach challenges with a fresh perspective.
+
+# About section heading and the italic line under it
+headline: "Research Associate in Human Robot Collaboration."
+tagline: "Researching how multiple robots and multiple humans can collaborate safely."
 
 monologue:
   - I began my academic journey with a Bachelor of Engineering in Electronics from the University of Mumbai, India. During my undergraduate studies, I developed a strong foundation in core engineering principles, problem-solving and programming, which set the stage for my future endeavors in advanced technologies.
-  - Building on this foundation, I pursued a Master’s degree in Embedded Systems Engineering at Albert Ludwigs Universität Freiburg, Germany, specializing in Artificial Intelligence. This program allowed me to delve deep into machine learning, data processing and system optimization while gaining hands-on experience in implementing AI-based solutions. My Master’s thesis focused on stabilizing robotic end-effectors using one-shot imitation learning, showcasing my ability to address real-world challenges with innovative AI applications.
+  - Building on this foundation, I pursued a Master’s degree in Embedded Systems Engineering at Albert Ludwigs Universität Freiburg, Germany, specializing in Artificial Intelligence. This program allowed me to delve deep into machine learning, data processing and system optimization while gaining hands-on experience in implementing AI-based solutions. My Master’s thesis focused on refining robotic motions for visual servoing with long-horizon tasks, using one shot imitation learning on a UR3 robot.
 
-professions: "Robotics Developer, Machine Learning Engineer, Computer Vision Engineer, Data Scientist, Tutor, Content Writer, Video Editor"
+# Hero: roles cycled by the typing animation (comma separated)
+professions: "Research Associate, Human Robot Collaboration Researcher, Robotics Engineer, Embedded Systems Engineer, Traveler, Fan of Anime and Manga"
+
+# Resume section: line under the title, and the summary paragraph
+resume_intro: "A summary of my research, teaching, industry experience and education in robotics, artificial intelligence and embedded systems."
+summary: "Research Associate in human robot collaboration at the University of Regensburg, with a background in embedded systems, machine learning and robotics. Experienced in robot safety research, setting up a robot lab, teaching and student supervision, and in embedded software and hardware development in industry."
 
 personal_info:
   name: "Jayesh Tawade"
@@ -27,58 +72,46 @@ education:
     location: "Freiburg, Germany"
     duration: "10.2020 - 03.2024"
     specialization: "Artificial Intelligence"
+    thesis_type: "Master's thesis"
     thesis: "Refining Robotic Motions for Visual Servoing with Long-Horizon Tasks"
+    thesis_link: "https://www.overleaf.com/read/qvhpdcqvrsjh#09ead3"
+    tools: "Python, PyTorch, OpenCV, Open3D, SAM, Intel RealSense, UR3"
+    description:
+      - "Implemented one shot imitation learning for long horizon manipulation tasks on a UR3 robot, building on FlowControl visual servoing with PyTorch, to improve the accuracy of object placement."
+      - "Compared nine methods, including PID control, to smooth jerky and noisy robot motions caused by optical flow; Adaptive Momentum raised successful runs from 192 to 212 of 300 (64% to 71%) in simulation, and Goal Variance (202 of 300) worked best on the real robot."
+      - "Segmented and tracked object masks with the Segment Anything Model (SAM) and OpenCV, and processed Intel RealSense depth data as 3D point clouds in Open3D."
   - degree: "Bachelor of Engineering in Electronics"
     university: "University of Mumbai"
     location: "Mumbai, India"
     duration: "07.2014 - 06.2018"
     specialization: ""
+    thesis_type: "Bachelor's thesis"
     thesis: "Grid-Synchronized Solar Micro Inverter System"
+    description:
+      - "Developed a solar micro inverter with embedded control on a TMS320 controller for grid synchronization and maximum power point tracking (MPPT), and designed its circuit boards in KiCAD."
 
-
-skills:
-  - name: Python
-    proficiency: 80
-  - name: C/C++
-    proficiency: 60
-  - name: Java
-    proficiency: 80
-  - name: C#
-    proficiency: 65
-  - name: SQL
-    proficiency: 65
-  - name: JavaScript
-    proficiency: 80
-  - name: Microcontroller Programming (Arduino/ESP32)
-    proficiency: 65
-  - name: PyTorch/Tensorflow
-    proficiency: 80
-  - name: Scikit-Learn
-    proficiency: 75
-  - name: Git
-    proficiency: 70
-  - name: Containers (Docker)
-    proficiency: 60
-  - name: Robot Operating System
-    proficiency: 60
-  - name: CAD Modelling (OnShape)
-    proficiency: 75
-  - name: Documentation (Office Suite/LaTeX)
-    proficiency: 90
-  - name: LTSpice
-    proficiency: 65
-  - name: KiCAD
-    proficiency: 60
+# Skills section: groups from the CV (first three in the left column, the rest on the right)
+skill_groups:
+  - name: "Robotics"
+    skills: "ROS 2, Universal Robots (UR3, UR5e, UR7e), PyBullet, visual servoing, trajectory planning, robot kinematics and dynamics, human robot collaboration, digital twins, MuJoCo (learning)"
+  - name: "ML and Vision"
+    skills: "PyTorch, TensorFlow, scikit-learn, MLflow, Gaussian Mixture Models, Reinforcement Learning, Imitation Learning, OpenCV, Open3D, SAM, Intel RealSense, NVIDIA TAO Toolkit, OpenGL"
+  - name: "Embedded"
+    skills: "C, C++, Arduino, ESP32, RP2040, ARM, KiCAD, PCB design, SMD soldering, SPI, I2C, UART, CAN, LTspice"
+  - name: "Software"
+    skills: "Python, C++, C#, Java, MATLAB, R, SQL, .NET, Windows Forms, HTML, CSS, JavaScript, Streamlit, Git, Docker, Kubernetes, Linux, Windows"
+  - name: "Research tools"
+    skills: "LaTeX (Overleaf), Zotero, Onshape (CAD), Microsoft Office, Photoshop, DaVinci Resolve"
 
 languages:
   - name: "English"
-    proficiency: "C1"
+    proficiency: "fluent, C1"
   - name: "German"
     proficiency: "B1"
   - name: "Hindi"
-    proficiency: "Native"
+    proficiency: "native"
   - name: "Marathi"
-    proficiency: "Native"
+    proficiency: "native"
 
 hobbies:
   - "Calisthenics"
@@ -89,117 +122,197 @@ hobbies:
   - "Anime"
   - "Sci-Fi"
 
-work_experience:
+# Experience: `academic_experience` fills the left Resume column, `work_experience`
+# (industry) the right one, above Education.
+# `responsibilities` is a plain bullet list.
+# `groups` (optional) splits a long role into headed groups; each point may use
+# <strong>/<em>, and a point can be {text, sub} for a nested list.
+academic_experience:
   - job_title: "Research Associate"
-    company: "University of Regensburg"
+    company: "University of Regensburg, Chair of Artificial Intelligence in IT Security"
     location: "Regensburg, Germany"
-    duration: "09. 2024 - present"
-    responsibilities:
-      - "Pursuing research in multi-human-multi-robot collaboration, investigating task allocation, control sharing and human ergonomics for effective team dynamics in HRC environments."
-      - "Responsible for setting up the robot lab, including drafting procurement plans, researching hardware, software and suppliers, to meet research needs."
-      - "Assist in the development of teaching material, conduct literature reviews and contribute to academic research papers and seminars."
-      - "Supervise Bachelor and Master thesis students, providing guidance in their research and writing process."
-      - "Collaborate with professors to create academic content and exercises for Object-Oriented Programming (OOP), Process Mining, Cyber Security Simulation and Robotics courses."
+    duration: "09.2024 - present"
+    groups:
+      - title: "Research: Collaboration between Multiple Humans and Multiple Robots"
+        points:
+          - "Researching a framework for the collaboration of multiple robots with multiple humans. AURA sharing extends uncertainty aware safety fields from one robot to teams of humans and robots; accepted as a poster at the RoSE 2026 workshop at ICRA 2026."
+          - "Developed AURA (Awareness of Uncertainty in Robot Actions), adaptive safety fields that encode the uncertainty of robot motion, in Python and PyBullet (with a planned extension to ROS 2 and MuJoCo); moving from Gaussian Mixture Model spheres to a continuous, fluid style field. Submitted to ICRA 2027, under review."
+          - "With AURA, raised task success rate from 0.56 to 0.92 over a baseline with one randomly spawned obstacle (0.44 to 0.60 with two, 0.42 to 0.48 with three), with obstacle detection F1 score of 0.87 to 0.91 and replanning success of 0.68 to 0.82."
+          - "Gathering and establishing metrics to evaluate manipulation in collaborative robotics (operations, performance, safety, security, trust and ergonomics) as a common basis for comparing collaboration frameworks."
+          - "Built a PyBullet simulation of the lab robots and validated the gap between simulation and the real robot (Sim2Real) with task performance, to realize a digital twin of the lab. Currently migrating it to MuJoCo for better accessibility and to ROS 2 for security assessment."
+      - title: "Robot Lab: Procurement, Setup and Security"
+        points:
+          - "Drafted the call for tenders (Ausschreibung) for the robot lab, including researching hardware and software against the research needs."
+          - "Set up the lab with three robots, a workstation and a simulation setup, including its IT security, the vision system (Intel RealSense D455f cameras) and further extensions for the robots (two Robotiq 2F-85 grippers and one Robotiq Hand-E gripper)."
+          - "Integrating and programming a showcase of three UR7e arms with automated motions that demonstrate four modes of collaboration (coexistence, sequential, cooperation, collaboration)."
+      - title: "Teaching"
+        points:
+          - text: "<strong>Collaborative Robotics</strong> (Master, Summer Semesters)"
+            sub:
+              - "Co-created the lecture and exercise content with the professor and taught the exercises and some of the lectures."
+              - "Designed lecture units on robot dynamics and robot selection, with homework sets, grading templates and exam preparation."
+              - "Wrote exercise sheets and solutions on trajectory planning and robot dynamics (Lagrangian mechanics, Jacobians, PID control)."
+              - "Created ROS 2 lecture materials, including a UR5e camera demo package used in class."
+          - text: "<strong>Object Oriented Programming (Java)</strong> (Bachelor, Winter Semesters)"
+            sub:
+              - "Co-created the lecture and exercise content with the professor and taught the exercises."
+              - "Created Java exercises on core object oriented concepts: classes, objects, constructors and control structures."
+              - "Held handover discussions (Abgabegespräche), in which students present and defend their submitted solutions."
+          - text: "<strong>Process Mining</strong> (Master, Summer Semesters)"
+            sub:
+              - "Supported the course with exercises and the handover discussions (Abgabegespräche) for student submissions."
+          - text: "<strong>Cybersicherheitsplanspiele (Cyber Security Simulation Games)</strong> (Summer Semesters)"
+            sub:
+              - "Actively supported the course and introduced students to Linux and the Bash command line."
+              - "Participated in the cyber security simulation exercises with the students."
+          - text: "<strong>Einführung in wissenschaftliches Arbeiten (Introduction to Scientific Work)</strong> (Bachelor, Every Semester)"
+            sub:
+              - "Developed and gave lectures that introduce Bachelor students to scientific work: the everyday life of a researcher, the structure of a scientific report and how to write one."
+              - "Gave hands-on tutorials on LaTeX with Overleaf and on reference management with Zotero."
+              - "Taught how to prepare and give a scientific presentation."
+          - text: "<strong>Examinations</strong> (Bachelor and Master, 09.2024 - present)"
+            sub:
+              - "Created and graded the examinations for Collaborative Robotics and Object Oriented Programming (Java)."
+      - title: "Supervision"
+        points:
+          - "Generating topics for Bachelor and Master theses, and for theoretical, practical (Praxis) and project seminars."
+          - "Supervising the work from start to finish: reviewing the exposé, guiding the students through the research and the writing, and reviewing and grading the final report."
+          - text: "Supervised Bachelor and Master students in theses and seminars, including:"
+            sub:
+              - "<em>Development of a Digital Twin of the Robot Lab with Collaborative Settings.</em> Master's thesis, ongoing (Winter Semester 2026/27)."
+              - "<em>Framework for Security Testing of Collaborative Robots.</em> Praxis seminar, ongoing (Winter Semester 2026/27)."
+              - "<em>Systematic Literature Review of Established Metrics for Human-Robot Collaboration.</em> Theoretical seminar, ongoing (Winter Semester 2026/27)."
+              - "<em>A Comparative Analysis of PolyScope X and PolyScope 5 for Executing and Evaluating Collaborative Robot Simulations.</em> Bachelor's thesis (Summer Semester 2026)."
+              - "<em>Multi-Human Cobot Collaboration: A Review of Control Architectures.</em> Theoretical seminar (Winter Semester 2025/26)."
+      - title: "Publications and Academic Service"
+        points:
+          - "<strong>J. S. Tawade</strong> and M. Leitner. <em>AURA: Awareness of Uncertainty in Robot Actions.</em> IEEE International Conference on Robotics and Automation (ICRA), 2027. Under review."
+          - "<strong>J. S. Tawade</strong> and M. Leitner. <em>Multiple Human Robot Collaboration with AURA Sharing.</em> Poster, RoSE 2026 Workshop at ICRA 2026."
+          - "Reviewed research papers by other authors for scientific conferences as subreviewer (external reviewer): CBI-EDOC 2025 and CBI-EDOC 2026."
+      - title: "Event Organization and Surveys"
+        points:
+          - "Co-organized the Regensburg CTF 2025 (Capture the Flag) of the chair with around 50 participants: promoted the event across the campus and helped students get acquainted with the competition."
+          - "Creating and maintaining multilingual forms (German and English) for registrations, feedback and surveys, for example for the Regensburg CTF 2025 and for the survey of the Dagstuhl Seminar on Cyber Security Experimentation Beyond Exercises."
 
+work_experience:
   - job_title: "Embedded Software Engineer"
     company: "Goodbot"
     location: "Freiburg, Germany"
     duration: "05.2023 - 01.2024"
     responsibilities:
-      - "Integrated hardware and software for lab robotics, proficient in microcontroller programming (Arduino, ESP32, RP2040) with C and Python."
-      - "Developed electrical schematics with KiCAD and assembled PCBs."
-      - "Led the IPX2 compliance, independently negotiating with suppliers for optimal sealing materials."
-      - "Improved servo motor angle prediction accuracy using machine learning algorithms."
+      - "Integrated hardware and software for laboratory robots, programming Arduino, ESP32 and RP2040 microcontrollers in C and Python over I2C, SPI and UART."
+      - "Designed electrical schematics in KiCAD, assembled SMD circuit boards, and debugged prototypes and sensors during testing."
+      - "Supported the CAD design of robot components, with a focus on manufacturability, 3D modeling and prototyping."
+      - "Led IPX2 compliance for the lab robots: negotiated with suppliers for sealing materials, defined test protocols, and designed gaskets and 3D parts in CAD."
+      - "Reduced the error in predicting the supply voltage of the servo motors from over 2 V to below 0.1 V with machine learning."
 
   - job_title: "Assembly Specialist"
     company: "Micropelt"
     location: "Umkirch, Germany"
     duration: "09.2021 - 03.2023"
     responsibilities:
-      - "Oversaw radiator valve production, including SMD soldering and packaging."
-      - "Streamlined electronic circuit board debugging and repairs."
-      - "Detailed documentation for quality control and standardized training procedures."
+      - "Coordinated the production of radiator valves, including SMD soldering and packaging."
+      - "Debugged and repaired electronic circuit boards, and streamlined this process."
+      - "Wrote documentation for quality control and standardized training procedures, and improved line efficiency with lean manufacturing methods."
 
   - job_title: "Maintenance Engineer Trainee"
     company: "Mahindra Accelo"
     location: "Pune, India"
     duration: "10.2019 - 09.2020"
     responsibilities:
-      - "Maintained and repaired Servo Press machinery specializing in hydraulic and pneumatic systems."
-      - "Developed a CMS using ASP.NET and integrated a Python ML model for statistical evidence tracking."
+      - "Maintained and repaired an 800 ton servo press for steel stamping, with a focus on its hydraulic and pneumatic systems."
+      - "Assisted in replacing the wheels of the plant crane used for coil loading, and repaired the crane to restore its efficient use."
+      - "Built a portal in ASP.NET MVC and SQL for invoices, transactions and downtime logging, with a Python machine learning model (Flask) to optimize material flow."
 
   - job_title: "Software Developer Trainee"
     company: "Idealake"
     location: "Mumbai, India"
     duration: "07.2019 - 09.2019"
     responsibilities:
-      - "Developed a financial website using MVC architecture on the .NET Framework."
-      - "Enhanced functionality with WCF services for seamless data exchange."
+      - "Developed a financial web application on the .NET Framework with MVC architecture, using WCF services for data exchange, and HTML, CSS and JavaScript for the front end."
 
+  - job_title: "Summer Trainee Intern"
+    company: "Forbes and Company Limited"
+    location: "Mumbai, India"
+    duration: "06.2017 - 07.2017"
+    responsibilities:
+      - "Studied the electronic and mechanical structure of complex CNC machines, their functioning and industrial applications."
+
+# Resume section: "Further Projects" (from the CV)
 projects:
-  - title: "Master's Thesis: Refining Robotic Motions for Visual Servoing with Long-Horizon Tasks"
+  - title: "Flood Detection from Satellite Imagery"
+    tools: "TensorFlow, NVIDIA TAO Toolkit, ResNet18, Triton Inference Server, Sentinel-1"
     description:
-      - "Implemented one-shot imitation learning for long-horizon tasks using PyTorch."
-      - "Improved object placement accuracy by refining optical flow-generated movements with OpenCV."
-      - "Integrated OpenCV and RealSense cameras for depth processing."
-  - title: "Bachelor's Thesis: Grid-Synchronized Solar Micro Inverter System"
+      - "Trained a flood segmentation model on Sentinel-1 radar imagery with ResNet18 transfer learning (NVIDIA TAO), and deployed it on Triton Inference Server for real time disaster response."
+  - title: "Object Detection and Image Generation"
+    tools: "Python, OpenCV, PyTorch"
     description:
-      - "Implemented a cost-effective solar power system with a TMS320xx processor for micro-inverter control."
-      - "Designed and assembled PCBs using KiCAD."
-  - title: "Disaster Risk Management using Satellite Imagery"
+      - "Implemented Single Shot Detection (SSD) for object detection in video, and Generative Adversarial Networks (GANs) for image synthesis."
+  - title: "Vehicle Classification with a Convolutional Neural Network"
+    tools: "TensorFlow"
     description:
-      - "Developed and deployed a flood detection model using Sentinel-1 imagery and TensorFlow."
-      - "Employed ResNet18 for transfer learning and real-time response pipelines."
+      - "Designed a custom convolutional neural network for vehicle classification, using feature matching and data augmentation to improve accuracy."
 
 certifications:
   - name: "Data Cleaning"
     provider: "Kaggle"
-    date: "Dec. 2024"
+    date: "12.2024"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/data-cleaning"
   - name: "Feature Engineering"
     provider: "Kaggle"
-    date: "Dec. 2024"
+    date: "12.2024"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/feature-engineering"
   - name: "Time Series"
     provider: "Kaggle"
-    date: "Oct. 2024"
+    date: "10.2024"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/time-series"
   - name: "Pandas"
     provider: "Kaggle"
-    date: "Apr. 2024"
+    date: "04.2024"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/pandas"
   - name: "Intermediate Machine Learning"
     provider: "Kaggle"
-    date: "Jan. 2024"
+    date: "01.2024"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/intermediate-machine-learning"
-  - name: "Deep Learning and Computer Vision A-Z: OpenCV, SSD & GANs"
-    provider: "Udemy"
-    date: "Mar. 2023"
-    link: "https://www.udemy.com/certificate/UC-83c7f2fb-fe3d-4cc5-a2ac-46c9e9c69d4e/"
   - name: "Computer Vision"
     provider: "Kaggle"
-    date: "Jan. 2023"
+    date: "01.2023"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/computer-vision"
   - name: "Intro to Deep Learning"
     provider: "Kaggle"
-    date: "Oct. 2022"
+    date: "10.2022"
     link: "https://www.kaggle.com/learn/certification/jayeshsantoshtawade/intro-to-deep-learning"
+  - name: "Deep Learning and Computer Vision A–Z: OpenCV, SSD and GANs"
+    provider: "Udemy"
+    date: "03.2023"
+    link: "https://www.udemy.com/certificate/UC-83c7f2fb-fe3d-4cc5-a2ac-46c9e9c69d4e/"
   - name: "Microsoft Technology Associate: Software Development Fundamentals"
     provider: "Microsoft"
-    date: "Aug. 2016"
+    date: "08.2016"
 
 extracurricular_activities:
   - "Member of the Organizing Committee, Vauban Sommerfest (2023)."
   - "Coordinator of the organizing committee for ‘Oscillation’ (2017)."
   - "Helped with publicity, marketing and sponsorships for Fusion cultural festival (2015)."
 
+# Portfolio cards. A local thumbnail or link that does not exist yet is shown
+# as a "coming soon" placeholder (see app.py), so the card works before the files are added.
 portfolio:
+  - title: "Multiple Human Robot Collaboration with AURA Sharing"
+    category: "filter-projects"
+    description: "Poster at the RoSE 2026 workshop at ICRA 2026 (J. S. Tawade and M. Leitner)."
+    placeholder_text: "Poster image coming soon"
+    thumbnail: "static/data/poster_aura_sharing.jpg"
+    video: ""
+    link: "static/data/poster_aura_sharing.pdf"
+    tags: ["Robotics", "Human Robot Collaboration", "Safety"]
+
   - title: "Refining Robotic Motions for Visual Servoing with Long-Horizon Tasks"
     category: "filter-projects"
-    description: "A Master's thesis project focusing on improving object placement accuracy by refining robotic movements using one-shot imitation learning and optical flow techniques."
-    thumbnail: "static/data/thumbnail_thesis.png"  
-    video: "https://www.youtube.com/embed/emjk6bjiyzU" 
-    link: "https://drive.google.com/file/d/1jnC06NDKSeeeS3nBYhPq-7bgKb-7A83Z/view?usp=sharing" 
+    description: "Master's thesis on a UR3 robot: successful runs rose from 64% to 71% in simulation."
+    thumbnail: "static/data/thumbnail_thesis.png"
+    video: "https://www.youtube.com/embed/emjk6bjiyzU"
+    link: "https://drive.google.com/file/d/1jnC06NDKSeeeS3nBYhPq-7bgKb-7A83Z/view?usp=sharing"
     tags: ["Robotics", "Machine Learning", "Computer Vision"]
 
   - title: "Struggles of Teaching with EngMan in Germany"

@@ -1,0 +1,254 @@
+# German version of info.yaml (served at /de).
+# Only text lives here. A top-level key that is missing falls back to info.yaml;
+# for `ui` and `personal_info` single fields fall back too. Lists (jobs,
+# education, portfolio, ...) replace the English list as a whole, so keep them complete.
+# Official titles (theses, publications, projects, certificates, company job
+# titles, tools) stay in English; course names are given in German.
+
+ui:
+  nav_home: "Start"
+  nav_about: "Über mich"
+  nav_resume: "Lebenslauf"
+  nav_skills: "Kenntnisse"
+  nav_portfolio: "Portfolio"
+  hero_prefix: "Ich bin"
+  about_title: "Über mich"
+  birthday: "Geburtstag"
+  phone: "Telefon"
+  city: "Stadt"
+  age: "Alter"
+  degree: "Abschluss"
+  email: "E-Mail"
+  resume_title: "Lebenslauf"
+  view_cv: "Lebenslauf ansehen"
+  summary: "Profil"
+  academic_experience: "Akademische Erfahrung"
+  industry_experience: "Berufserfahrung in der Industrie"
+  education: "Ausbildung"
+  specialization: "mit Schwerpunkt"
+  further_projects: "Weitere Projekte"
+  certifications: "Zertifikate"
+  skills_title: "Kenntnisse"
+  skills_intro: "Ein Überblick über meine wichtigsten technischen Kompetenzen."
+  languages: "Sprachen"
+  portfolio_title: "Portfolio"
+  filter_all: "Alle"
+  filter_projects: "Projekte"
+  filter_content: "Beiträge"
+  image_soon: "Bild folgt in Kürze"
+  open_link: "Öffnen"
+
+about_me:
+  - Hallo, ich bin Jayesh Santosh Tawade, seit September 2024 Wissenschaftlicher Mitarbeiter im Bereich Mensch-Roboter-Kollaboration am Chair of Artificial Intelligence in IT Security der Universität Regensburg. Ich habe einen Master in Embedded Systems Engineering der Albert Ludwigs Universität Freiburg mit Schwerpunkt Künstliche Intelligenz.
+  - Ich forsche zur Zusammenarbeit mehrerer Roboter mit mehreren Menschen. Dabei erweitere ich unsicherheitsbewusste Sicherheitsfelder von einem einzelnen Roboter auf Teams aus Menschen und Robotern (AURA Sharing), und ich habe das Roboterlabor des Lehrstuhls mit drei UR7e-Armen aufgebaut. Außerdem lehre ich Kollaborative Robotik und Objektorientierte Programmierung und betreue Bachelor- und Masterstudierende.
+  - Neben meiner Arbeit schaue ich gern Anime, lese Manga und höre Musik und anregende Podcasts. Gespräche über Raum und Zeit begeistern mich. Sport hilft mir, aktiv und konzentriert zu bleiben. Diese Interessen fördern meine Kreativität und helfen mir, Herausforderungen mit frischem Blick anzugehen.
+
+headline: "Wissenschaftlicher Mitarbeiter für Mensch-Roboter-Kollaboration."
+tagline: "Ich erforsche, wie mehrere Roboter und mehrere Menschen sicher zusammenarbeiten können."
+
+monologue:
+  - Meinen akademischen Weg begann ich mit einem Bachelor of Engineering in Electronics an der University of Mumbai, Indien. Im Studium legte ich ein solides Fundament in den Ingenieurgrundlagen, im Lösen von Problemen und in der Programmierung, das den Weg für meine weitere Arbeit mit fortgeschrittenen Technologien ebnete.
+  - Darauf aufbauend studierte ich Embedded Systems Engineering (Master of Science) an der Albert Ludwigs Universität Freiburg, Deutschland, mit Schwerpunkt Künstliche Intelligenz. Das Studium vertiefte meine Kenntnisse in maschinellem Lernen, Datenverarbeitung und Systemoptimierung und gab mir praktische Erfahrung mit KI-basierten Lösungen. In meiner Masterarbeit habe ich Roboterbewegungen für Visual Servoing bei Aufgaben mit langem Zeithorizont verfeinert, mit One-Shot Imitation Learning auf einem UR3-Roboter.
+
+professions: "Wissenschaftlicher Mitarbeiter, Forscher für Mensch-Roboter-Kollaboration, Robotik-Ingenieur, Embedded-Systems-Ingenieur, Weltenbummler, Fan von Anime und Manga"
+
+resume_intro: "Ein Überblick über meine Forschung, Lehre, Industrieerfahrung und Ausbildung in Robotik, Künstlicher Intelligenz und Embedded Systems."
+summary: "Wissenschaftlicher Mitarbeiter für Mensch-Roboter-Kollaboration an der Universität Regensburg, mit Hintergrund in Embedded Systems, maschinellem Lernen und Robotik. Erfahrung in der Forschung zur Robotersicherheit, im Aufbau eines Roboterlabors, in der Lehre und der Betreuung von Studierenden sowie in der Entwicklung von Embedded Software und Hardware in der Industrie."
+
+personal_info:
+  date_of_birth: "15. März 1996"
+  country: Deutschland
+
+education:
+  - degree: "Master of Science in Embedded Systems Engineering"
+    university: "Albert Ludwigs Universität Freiburg"
+    location: "Freiburg, Deutschland"
+    duration: "10.2020 - 03.2024"
+    specialization: "Künstliche Intelligenz"
+    thesis_type: "Masterarbeit"
+    thesis: "Refining Robotic Motions for Visual Servoing with Long-Horizon Tasks"
+    thesis_link: "https://www.overleaf.com/read/qvhpdcqvrsjh#09ead3"
+    tools: "Python, PyTorch, OpenCV, Open3D, SAM, Intel RealSense, UR3"
+    description:
+      - "Implementierung von One-Shot Imitation Learning für Manipulationsaufgaben mit langem Zeithorizont auf einem UR3-Roboter, aufbauend auf FlowControl Visual Servoing mit PyTorch, um die Genauigkeit beim Ablegen von Objekten zu verbessern."
+      - "Vergleich von neun Methoden, darunter PID-Regelung, zur Glättung ruckartiger und verrauschter Roboterbewegungen durch optischen Fluss; Adaptive Momentum steigerte die erfolgreichen Durchläufe in der Simulation von 192 auf 212 von 300 (64 % auf 71 %), und Goal Variance (202 von 300) funktionierte am realen Roboter am besten."
+      - "Segmentierung und Tracking von Objektmasken mit dem Segment Anything Model (SAM) und OpenCV sowie Verarbeitung von Intel-RealSense-Tiefendaten als 3D-Punktwolken in Open3D."
+  - degree: "Bachelor of Engineering in Electronics"
+    university: "University of Mumbai"
+    location: "Mumbai, Indien"
+    duration: "07.2014 - 06.2018"
+    specialization: ""
+    thesis_type: "Bachelorarbeit"
+    thesis: "Grid-Synchronized Solar Micro Inverter System"
+    description:
+      - "Entwicklung eines Solar-Mikrowechselrichters mit eingebetteter Steuerung auf einem TMS320-Controller für Netzsynchronisation und Maximum Power Point Tracking (MPPT) sowie Entwurf der Leiterplatten in KiCAD."
+
+skill_groups:
+  - name: "Robotik"
+    skills: "ROS 2, Universal Robots (UR3, UR5e, UR7e), PyBullet, Visual Servoing, Trajektorienplanung, Roboterkinematik und -dynamik, Mensch-Roboter-Kollaboration, digitale Zwillinge, MuJoCo (in Einarbeitung)"
+  - name: "ML und Bildverarbeitung"
+    skills: "PyTorch, TensorFlow, scikit-learn, MLflow, Gaussian Mixture Models, Reinforcement Learning, Imitation Learning, OpenCV, Open3D, SAM, Intel RealSense, NVIDIA TAO Toolkit, OpenGL"
+  - name: "Embedded"
+    skills: "C, C++, Arduino, ESP32, RP2040, ARM, KiCAD, Leiterplattendesign, SMD-Löten, SPI, I2C, UART, CAN, LTspice"
+  - name: "Software"
+    skills: "Python, C++, C#, Java, MATLAB, R, SQL, .NET, Windows Forms, HTML, CSS, JavaScript, Streamlit, Git, Docker, Kubernetes, Linux, Windows"
+  - name: "Forschungswerkzeuge"
+    skills: "LaTeX (Overleaf), Zotero, Onshape (CAD), Microsoft Office, Photoshop, DaVinci Resolve"
+
+languages:
+  - name: "Englisch"
+    proficiency: "fließend, C1"
+  - name: "Deutsch"
+    proficiency: "B1"
+  - name: "Hindi"
+    proficiency: "Muttersprache"
+  - name: "Marathi"
+    proficiency: "Muttersprache"
+
+academic_experience:
+  - job_title: "Wissenschaftlicher Mitarbeiter"
+    company: "Universität Regensburg, Chair of Artificial Intelligence in IT Security"
+    location: "Regensburg, Deutschland"
+    duration: "09.2024 - heute"
+    groups:
+      - title: "Forschung: Zusammenarbeit zwischen mehreren Menschen und mehreren Robotern"
+        points:
+          - "Laufende Forschung an einem Framework für die Zusammenarbeit mehrerer Roboter mit mehreren Menschen. AURA Sharing erweitert unsicherheitsbewusste Sicherheitsfelder von einem Roboter auf Teams aus Menschen und Robotern; als Poster beim RoSE 2026 Workshop auf der ICRA 2026 angenommen."
+          - "Entwicklung von AURA (Awareness of Uncertainty in Robot Actions), adaptiven Sicherheitsfeldern, die die Unsicherheit von Roboterbewegungen abbilden, in Python und PyBullet (geplante Erweiterung auf ROS 2 und MuJoCo); Weiterentwicklung von Gaussian-Mixture-Model-Kugeln zu einem kontinuierlichen, fluidartigen Feld. Bei der ICRA 2027 eingereicht, in Begutachtung."
+          - "Mit AURA Steigerung der Erfolgsquote von 0,56 auf 0,92 gegenüber einer Baseline mit einem zufällig platzierten Hindernis (0,44 auf 0,60 bei zwei, 0,42 auf 0,48 bei drei), bei einem F1-Score der Hinderniserkennung von 0,87 bis 0,91 und einer Erfolgsquote der Neuplanung von 0,68 bis 0,82."
+          - "Laufende Erhebung und Etablierung von Metriken zur Bewertung von Manipulation in der kollaborativen Robotik (Betrieb, Leistung, Safety, Security, Vertrauen und Ergonomie) als gemeinsame Grundlage für den Vergleich von Kollaborations-Frameworks."
+          - "Aufbau einer PyBullet-Simulation der Laborroboter und Validierung der Lücke zwischen Simulation und realem Roboter (Sim2Real) anhand der Aufgabenleistung, um einen digitalen Zwilling des Labors zu realisieren. Derzeit Migration nach MuJoCo für bessere Zugänglichkeit und nach ROS 2 für die Bewertung der IT-Sicherheit."
+      - title: "Roboterlabor: Beschaffung, Aufbau und IT-Sicherheit"
+        points:
+          - "Erstellung der Ausschreibung für das Roboterlabor, einschließlich der Recherche von Hardware und Software anhand der Forschungsanforderungen."
+          - "Aufbau des Labors mit drei Robotern, einer Workstation und einer Simulationsumgebung, einschließlich IT-Sicherheit, Kamerasystem (Intel RealSense D455f) und weiterer Erweiterungen für die Roboter (zwei Robotiq 2F-85 Greifer und ein Robotiq Hand-E Greifer)."
+          - "Laufende Integration und Programmierung eines Showcases mit drei UR7e-Armen und automatisierten Bewegungen, die vier Kollaborationsmodi zeigen (Koexistenz, sequenziell, Kooperation, Kollaboration)."
+      - title: "Lehre"
+        points:
+          - text: "<strong>Kollaborative Robotik</strong> (Master, Sommersemester)"
+            sub:
+              - "Gemeinsame Erstellung der Vorlesungs- und Übungsinhalte mit der Professur sowie Durchführung der Übungen und einiger Vorlesungen."
+              - "Konzeption von Vorlesungseinheiten zu Roboterdynamik und Roboterauswahl, mit Hausaufgaben, Bewertungsvorlagen und Prüfungsvorbereitung."
+              - "Erstellung von Übungsblättern und Lösungen zu Trajektorienplanung und Roboterdynamik (Lagrange-Mechanik, Jacobi-Matrizen, PID-Regelung)."
+              - "Erstellung von ROS 2 Vorlesungsmaterialien, einschließlich eines UR5e-Kamera-Demopakets für die Lehrveranstaltung."
+          - text: "<strong>Objektorientierte Programmierung (Java)</strong> (Bachelor, Wintersemester)"
+            sub:
+              - "Gemeinsame Erstellung der Vorlesungs- und Übungsinhalte mit der Professur und Durchführung der Übungen."
+              - "Erstellung von Java-Übungen zu Grundkonzepten der Objektorientierung: Klassen, Objekte, Konstruktoren und Kontrollstrukturen."
+              - "Durchführung von Abgabegesprächen, in denen Studierende ihre eingereichten Lösungen vorstellen und verteidigen."
+          - text: "<strong>Process Mining</strong> (Master, Sommersemester)"
+            sub:
+              - "Unterstützung der Lehrveranstaltung mit Übungen und Abgabegesprächen zu den studentischen Abgaben."
+          - text: "<strong>Cybersicherheitsplanspiele</strong> (Sommersemester)"
+            sub:
+              - "Aktive Unterstützung der Lehrveranstaltung und Einführung der Studierenden in Linux und die Bash-Kommandozeile."
+              - "Teilnahme an den Planspielübungen zur Cybersicherheit gemeinsam mit den Studierenden."
+          - text: "<strong>Einführung in wissenschaftliches Arbeiten</strong> (Bachelor, jedes Semester)"
+            sub:
+              - "Entwicklung und Durchführung von Vorlesungen, die Bachelorstudierende in das wissenschaftliche Arbeiten einführen: der Alltag in der Forschung, der Aufbau eines wissenschaftlichen Berichts und wie man ihn schreibt."
+              - "Praktische Tutorien zu LaTeX mit Overleaf und zur Literaturverwaltung mit Zotero."
+              - "Vermittlung, wie man eine wissenschaftliche Präsentation vorbereitet und hält."
+          - text: "<strong>Prüfungen</strong> (Bachelor und Master, 09.2024 - heute)"
+            sub:
+              - "Erstellung und Bewertung der Prüfungen für Kollaborative Robotik und Objektorientierte Programmierung (Java)."
+      - title: "Betreuung"
+        points:
+          - "Laufende Entwicklung von Themen für Bachelor- und Masterarbeiten sowie für theoretische, praktische (Praxis-) und Projektseminare."
+          - "Laufende Betreuung von Anfang bis Ende: Prüfung des Exposés, Begleitung der Studierenden bei Forschung und Schreiben sowie Begutachtung und Bewertung der Abschlussarbeit."
+          - text: "Betreute Abschlussarbeiten und Seminare von Bachelor- und Masterstudierenden, unter anderem:"
+            sub:
+              - "<em>Development of a Digital Twin of the Robot Lab with Collaborative Settings.</em> Masterarbeit, laufend (Wintersemester 2026/27)."
+              - "<em>Framework for Security Testing of Collaborative Robots.</em> Praxisseminar, laufend (Wintersemester 2026/27)."
+              - "<em>Systematic Literature Review of Established Metrics for Human-Robot Collaboration.</em> Theorieseminar, laufend (Wintersemester 2026/27)."
+              - "<em>A Comparative Analysis of PolyScope X and PolyScope 5 for Executing and Evaluating Collaborative Robot Simulations.</em> Bachelorarbeit (Sommersemester 2026)."
+              - "<em>Multi-Human Cobot Collaboration: A Review of Control Architectures.</em> Theorieseminar (Wintersemester 2025/26)."
+      - title: "Publikationen und akademische Tätigkeiten"
+        points:
+          - "<strong>J. S. Tawade</strong> und M. Leitner. <em>AURA: Awareness of Uncertainty in Robot Actions.</em> IEEE International Conference on Robotics and Automation (ICRA), 2027. In Begutachtung."
+          - "<strong>J. S. Tawade</strong> und M. Leitner. <em>Multiple Human Robot Collaboration with AURA Sharing.</em> Poster, RoSE 2026 Workshop auf der ICRA 2026."
+          - "Begutachtung von Forschungsarbeiten anderer Autorinnen und Autoren für wissenschaftliche Konferenzen als Subreviewer (externer Gutachter): CBI-EDOC 2025 und CBI-EDOC 2026."
+      - title: "Veranstaltungen und Umfragen"
+        points:
+          - "Mitorganisation des Regensburg CTF 2025 (Capture the Flag) des Lehrstuhls mit rund 50 Teilnehmenden: Bewerbung der Veranstaltung auf dem Campus und Heranführung der Studierenden an den Wettbewerb."
+          - "Laufende Erstellung und Pflege mehrsprachiger Formulare (Deutsch und Englisch) für Anmeldungen, Feedback und Umfragen, zum Beispiel für das Regensburg CTF 2025 und für die Umfrage des Dagstuhl-Seminars „Cyber Security Experimentation Beyond Exercises“."
+
+work_experience:
+  - job_title: "Embedded Software Engineer"
+    company: "Goodbot"
+    location: "Freiburg, Deutschland"
+    duration: "05.2023 - 01.2024"
+    responsibilities:
+      - "Integration von Hardware und Software für Laborroboter; Programmierung von Arduino-, ESP32- und RP2040-Mikrocontrollern in C und Python über I2C, SPI und UART."
+      - "Entwurf elektrischer Schaltpläne in KiCAD, Bestückung von SMD-Leiterplatten sowie Fehlersuche an Prototypen und Sensoren während der Tests."
+      - "Unterstützung bei der CAD-Konstruktion von Roboterkomponenten mit Fokus auf Fertigungsgerechtigkeit, 3D-Modellierung und Prototyping."
+      - "Leitung der IPX2-Konformität für die Laborroboter: Verhandlungen mit Lieferanten über Dichtungsmaterialien, Definition von Testprotokollen sowie Konstruktion von Dichtungen und 3D-Teilen in CAD."
+      - "Reduzierung des Fehlers bei der Vorhersage der Versorgungsspannung der Servomotoren von über 2 V auf unter 0,1 V mit maschinellem Lernen."
+
+  - job_title: "Assembly Specialist"
+    company: "Micropelt"
+    location: "Umkirch, Deutschland"
+    duration: "09.2021 - 03.2023"
+    responsibilities:
+      - "Koordination der Produktion von Heizkörperventilen, einschließlich SMD-Löten und Verpackung."
+      - "Fehlersuche und Reparatur elektronischer Leiterplatten sowie Optimierung dieses Prozesses."
+      - "Erstellung von Dokumentation für die Qualitätskontrolle und standardisierte Schulungsabläufe sowie Steigerung der Linieneffizienz mit Lean-Manufacturing-Methoden."
+
+  - job_title: "Maintenance Engineer Trainee"
+    company: "Mahindra Accelo"
+    location: "Pune, Indien"
+    duration: "10.2019 - 09.2020"
+    responsibilities:
+      - "Wartung und Reparatur einer 800-Tonnen-Servopresse für das Stahlstanzen mit Schwerpunkt auf Hydraulik und Pneumatik."
+      - "Mitarbeit beim Austausch der Räder des Werkskrans für die Coil-Beladung und Reparatur des Krans, um seine effiziente Nutzung wiederherzustellen."
+      - "Entwicklung eines Portals in ASP.NET MVC und SQL für Rechnungen, Transaktionen und Stillstandserfassung, mit einem Python-Modell für maschinelles Lernen (Flask) zur Optimierung des Materialflusses."
+
+  - job_title: "Software Developer Trainee"
+    company: "Idealake"
+    location: "Mumbai, Indien"
+    duration: "07.2019 - 09.2019"
+    responsibilities:
+      - "Entwicklung einer Finanz-Webanwendung auf dem .NET Framework mit MVC-Architektur, WCF-Services für den Datenaustausch sowie HTML, CSS und JavaScript im Frontend."
+
+  - job_title: "Summer Trainee Intern"
+    company: "Forbes and Company Limited"
+    location: "Mumbai, Indien"
+    duration: "06.2017 - 07.2017"
+    responsibilities:
+      - "Studium des elektronischen und mechanischen Aufbaus komplexer CNC-Maschinen, ihrer Funktionsweise und ihrer industriellen Anwendungen."
+
+projects:
+  - title: "Flood Detection from Satellite Imagery"
+    tools: "TensorFlow, NVIDIA TAO Toolkit, ResNet18, Triton Inference Server, Sentinel-1"
+    description:
+      - "Training eines Modells zur Segmentierung von Überschwemmungen auf Sentinel-1-Radarbildern mit ResNet18-Transfer-Learning (NVIDIA TAO) und Deployment auf dem Triton Inference Server für die Katastrophenhilfe in Echtzeit."
+  - title: "Object Detection and Image Generation"
+    tools: "Python, OpenCV, PyTorch"
+    description:
+      - "Implementierung von Single Shot Detection (SSD) zur Objekterkennung in Videos und von Generative Adversarial Networks (GANs) zur Bildsynthese."
+  - title: "Vehicle Classification with a Convolutional Neural Network"
+    tools: "TensorFlow"
+    description:
+      - "Entwurf eines eigenen Convolutional Neural Network zur Fahrzeugklassifikation, mit Feature Matching und Datenaugmentation zur Verbesserung der Genauigkeit."
+
+portfolio:
+  - title: "Multiple Human Robot Collaboration with AURA Sharing"
+    category: "filter-projects"
+    description: "Poster beim RoSE 2026 Workshop auf der ICRA 2026 (J. S. Tawade und M. Leitner)."
+    placeholder_text: "Posterbild folgt in Kürze"
+    thumbnail: "static/data/poster_aura_sharing.jpg"
+    video: ""
+    link: "static/data/poster_aura_sharing.pdf"
+
+  - title: "Refining Robotic Motions for Visual Servoing with Long-Horizon Tasks"
+    category: "filter-projects"
+    description: "Masterarbeit an einem UR3-Roboter: erfolgreiche Durchläufe in der Simulation von 64 % auf 71 % gesteigert."
+    thumbnail: "static/data/thumbnail_thesis.png"
+    video: "https://www.youtube.com/embed/emjk6bjiyzU"
+    link: "https://drive.google.com/file/d/1jnC06NDKSeeeS3nBYhPq-7bgKb-7A83Z/view?usp=sharing"
+
+  - title: "Struggles of Teaching with EngMan in Germany"
+    category: "filter-content"
+    description: "Ein Blogbeitrag (auf Englisch) über die Herausforderungen und schönen Seiten des Unterrichtens im Ausland."
+    thumbnail: "https://miro.medium.com/v2/resize:fit:720/format:webp/1*V6b1QPnXyza9EXzueYjIjQ.jpeg"
+    video: ""
+    link: "https://medium.com/@jay37tawade/struggles-of-teaching-with-engman-in-germany-f978dba8b65a"

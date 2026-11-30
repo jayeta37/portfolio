@@ -205,6 +205,23 @@ h6 {
   background: var(--accent-color);
 }
 
+.header .lang-switch {
+  margin: -10px 0 20px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: color-mix(in srgb, var(--default-color), transparent 50%);
+}
+
+.header .lang-switch a {
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+  padding: 2px 6px;
+}
+
+.header .lang-switch a:hover,
+.header .lang-switch a.active {
+  color: var(--accent-color);
+}
+
 @media (min-width: 1200px) {
 
   .header~main,
@@ -618,6 +635,28 @@ section,
   }
 }
 
+/* Timeline (cover) style: on wider screens the hero takes the photo's own
+   proportions, so the whole panorama is shown instead of a zoomed crop.
+   Update the ratio if the image in templates/index.html is replaced. */
+@media (min-width: 769px) {
+  .hero {
+    min-height: 0;
+    aspect-ratio: 3024 / 1414;
+  }
+}
+
+/* Phones: the banner would be too short for the name, so keep a taller crop
+   centered on the person (right side of the photo). */
+@media (max-width: 768px) {
+  .hero {
+    min-height: 60vh;
+  }
+
+  .hero img {
+    object-position: 75% center;
+  }
+}
+
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
@@ -718,6 +757,23 @@ section,
   background-color: var(--accent-color);
 }
 
+.skills .skill-group {
+  margin-bottom: 25px;
+}
+
+.skills .skill-group h4 {
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.skills .skill-group p {
+  margin: 0;
+}
+
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
@@ -763,6 +819,25 @@ section,
 
 .resume .resume-item:last-child {
   padding-bottom: 0;
+}
+
+.resume .resume-item .resume-group {
+  color: var(--accent-color);
+  font-weight: 600;
+  margin: 15px 0 8px 0;
+}
+
+.resume .resume-item .resume-tools {
+  margin-bottom: 8px;
+}
+
+.resume .resume-item ul ul {
+  margin-top: 6px;
+  padding-left: 18px;
+}
+
+.resume .resume-item ul ul li {
+  padding-bottom: 4px;
 }
 
 .resume .resume-item::before {
@@ -827,6 +902,19 @@ section,
 
 .portfolio .portfolio-content img {
   transition: 0.3s;
+}
+
+.portfolio .portfolio-placeholder {
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  border: 2px dashed var(--accent-color);
+  background: color-mix(in srgb, var(--default-color), transparent 92%);
+  color: var(--heading-color);
+  font-weight: 600;
 }
 
 .portfolio .portfolio-content .portfolio-info {

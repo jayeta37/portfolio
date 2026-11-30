@@ -1,10 +1,12 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="{{ lang }}">
 
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Portfolio - Jayesh Tawade</title>
+  <link rel="alternate" hreflang="en" href="{{ url_for('home', _external=True) }}">
+  <link rel="alternate" hreflang="de" href="{{ url_for('home_de', _external=True) }}">
+  <link rel="alternate" hreflang="x-default" href="{{ url_for('home', _external=True) }}">
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -42,10 +44,10 @@
     <i class="header-toggle d-xl-none bi bi-list"></i>
 
     <div class="profile-img">
-      <img src="{{ url_for('static', filename = '/img/profile.jpeg') }}" alt="" class="img-fluid rounded-circle">
+      <img src="{{ url_for('static', filename = '/img/profile.png') }}" alt="" class="img-fluid rounded-circle">
     </div>
 
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
+    <a href="#hero" class="logo d-flex align-items-center justify-content-center">
       <!-- Uncomment the line below if you also wish to use an image logo -->
       <!-- <img src="{{ url_for('static', filename = '/img/logo.png') }}" alt=""> -->
       <h1 class="sitename">Jayesh Tawade</h1>
@@ -59,11 +61,17 @@
       <a href="https://www.linkedin.com/in/jayesh-santosh-tawade-50371b129/" class="linkedin"><i class="bi bi-linkedin"></i></a>
     </div>
 
+    <div class="lang-switch text-center" aria-label="Language">
+      <a href="{{ url_for('home') }}" lang="en" hreflang="en" {% if lang == 'en' %}class="active" aria-current="page"{% endif %}>EN</a>
+      <span aria-hidden="true">|</span>
+      <a href="{{ url_for('home_de') }}" lang="de" hreflang="de" {% if lang == 'de' %}class="active" aria-current="page"{% endif %}>DE</a>
+    </div>
+
     <nav id="navmenu" class="navmenu">
       <ul>
-        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
-        <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+        <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>{{ t.nav_home }}</a></li>
+        <li><a href="#about"><i class="bi bi-person navicon"></i> {{ t.nav_about }}</a></li>
+        <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> {{ t.nav_resume }}</a></li>
         <!-- <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Portfolio</a></li> -->
         <!-- <li><a href="#services"><i class="bi bi-hdd-stack navicon"></i> Services</a></li> -->
         <!-- <li class="dropdown"><a href="#"><i class="bi bi-menu-button navicon"></i> <span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
@@ -83,8 +91,8 @@
             <li><a href="#">Dropdown 4</a></li>
           </ul>
         </li> -->
-        <li><a href="#skills"><i class="bi bi-file-earmark-code navicon"></i>Skills</a></li>
-        <li><a href="#portfolio"><i class="bi bi-boxes navicon"></i>Portfolio</a></li>
+        <li><a href="#skills"><i class="bi bi-file-earmark-code navicon"></i>{{ t.nav_skills }}</a></li>
+        <li><a href="#portfolio"><i class="bi bi-boxes navicon"></i>{{ t.nav_portfolio }}</a></li>
         <!-- <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li> -->
       </ul>
     </nav>
@@ -93,10 +101,10 @@
   <main class="main">
     <!-- Hero Section -->
     <section id="hero" class="hero section dark-background">
-      <img src="{{ url_for('static', filename = '/img/background.jpeg') }}" alt="" data-aos="fade-in" class="">
+      <img src="{{ url_for('static', filename = '/img/timeline.jpg') }}" alt="" data-aos="fade-in" class="">
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <h2>{{ data.personal_info.name }}</h2>
-        <p>I am a <span class="typed" data-typed-items="{{ data.professions }}">Robotics Developer</span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span><span class="typed-cursor typed-cursor--blink" aria-hidden="true"></span></p>
+        <p>{{ t.hero_prefix }} <span class="typed" data-typed-items="{{ data.professions }}">{{ data.professions.split(',')[0] }}</span></p>
       </div>
     </section><!-- /Hero Section -->
 
@@ -104,7 +112,7 @@
     <section id="about" class="about section">
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>About</h2>
+        <h2>{{ t.about_title }}</h2>
         {% for about in data.about_me %}
         <p>{{ about }}</p>
         {% endfor %}
@@ -113,27 +121,27 @@
       <div class="container" data-aos="fade-up" data-aos-delay="100">
         <div class="row gy-4 justify-content-center">
           <div class="col-lg-4">
-            <img src="{{ url_for('static', filename = '/img/profile.jpeg') }}" class="img-fluid" alt="">
+            <img src="{{ url_for('static', filename = '/img/profile.png') }}" class="img-fluid" alt="">
           </div>
           <div class="col-lg-8 content">
-            <h2>Research Associate &amp; Robotics Software Developer.</h2>
+            <h2>{{ data.headline }}</h2>
             <p class="fst-italic py-3">
-              Building Scalable Solutions at the Intersection of Data and Intelligence.
+              {{ data.tagline }}
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>{{ data.personal_info.date_of_birth }}</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.birthday }}:</strong> <span>{{ data.personal_info.date_of_birth }}</span></li>
                   <!-- <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span>www.example.com</span></li> -->
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span><a href="tel:{{ data.personal_info.phone }}">{{ data.personal_info.phone }}</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>{{ data.personal_info.city }}, {{ data.personal_info.country }}</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.phone }}:</strong> <span><a href="tel:{{ data.personal_info.phone }}">{{ data.personal_info.phone }}</a></span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.city }}:</strong> <span>{{ data.personal_info.city }}, {{ data.personal_info.country }}</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Age:</strong> <span>{{ age }}</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>{{ data.personal_info.highest_degree }}</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span><a href="mailto:{{ data.personal_info.email }}">{{ data.personal_info.email }}</a></span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.age }}:</strong> <span>{{ age }}</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.degree }}:</strong> <span>{{ data.personal_info.highest_degree }}</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>{{ t.email }}:</strong> <span><a href="mailto:{{ data.personal_info.email }}">{{ data.personal_info.email }}</a></span></li>
                   <!-- <li><i class="bi bi-chevron-right"></i> <strong>Freelance:</strong> <span>Available</span></li> -->
                 </ul>
               </div>
@@ -154,19 +162,19 @@
   <!-- Section Title -->
   <div class="container section-title" data-aos="fade-up">
     <div class="resume-header d-flex justify-content-between align-items-center">
-      <h2>Resume</h2>
-      <a id="print-resume" class="btn btn-dark bi bi-printer-fill" href="{{ url_for('static', filename = 'data/Jayesh_Resume.pdf') }}", download="Jayesh_Tawade_CV.pdf"></a>
-    </div>  
-    <p>A comprehensive summary of education, professional experience and achievements in the field of Embedded Systems, AI and Robotics.</p>
+      <h2>{{ t.resume_title }}</h2>
+      <a id="print-resume" class="btn btn-dark bi bi-file-earmark-pdf-fill" href="{{ url_for('static', filename = 'data/Jay_CV_detailed.pdf') }}#toolbar=0" target="_blank" rel="noopener" title="{{ t.view_cv }}" aria-label="{{ t.view_cv }}"></a>
+    </div>
+    <p>{{ data.resume_intro }}</p>
   </div><!-- End Section Title -->
 
   <div class="container">
     <div class="row">
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-        <h3 class="resume-title">Summary</h3>
+        <h3 class="resume-title">{{ t.summary }}</h3>
         <div class="resume-item pb-0">
           <h4>Jayesh Santosh Tawade</h4>
-          <p><em>Proficient in Embedded Systems Engineering, Artificial Intelligence and Robotics with hands-on experience in research, software development and engineering solutions for multi-human-multi-robot collaboration. Known for problem-solving and technical expertise in various frameworks and programming environments.</em></p>
+          <p><em>{{ data.summary }}</em></p>
           <ul>
             <li>{{ data.personal_info.city }}, {{ data.personal_info.country }}</li>
             <li>{{ data.personal_info.phone }}</li>
@@ -174,39 +182,91 @@
           </ul>
         </div><!-- End Resume Item -->
 
-        <h3 class="resume-title">Professional Experience</h3>
-        {% for experience in data.work_experience %}
+        {% macro experience_item(experience) %}
         <div class="resume-item">
           <h4>{{ experience['job_title'] }}</h4>
           <h5>{{ experience['duration'] }}</h5>
           <p><em>{{ experience['company'] }}, {{ experience['location'] }}</em></p>
+          {% if experience['responsibilities'] %}
           <ul>
             {% for responsibility in experience['responsibilities'] %}
             <li>{{ responsibility }}</li>
             {% endfor %}
           </ul>
+          {% endif %}
+          {% for group in experience['groups'] %}
+          <h6 class="resume-group">{{ group['title'] }}</h6>
+          <ul>
+            {% for point in group['points'] %}
+            {% if point is mapping %}
+            <li>{{ point['text']|safe }}
+              <ul>
+                {% for sub in point['sub'] %}
+                <li>{{ sub|safe }}</li>
+                {% endfor %}
+              </ul>
+            </li>
+            {% else %}
+            <li>{{ point|safe }}</li>
+            {% endif %}
+            {% endfor %}
+          </ul>
+          {% endfor %}
         </div><!-- End Resume Item -->
-        {% endfor %}
+        {% endmacro %}
+
+        <h3 class="resume-title">{{ t.academic_experience }}</h3>
+        {% for experience in data.academic_experience %}{{ experience_item(experience) }}{% endfor %}
       </div>
 
       <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
 
-        <h3 class="resume-title">Education</h3>
+        <h3 class="resume-title">{{ t.industry_experience }}</h3>
+        {% for experience in data.work_experience %}{{ experience_item(experience) }}{% endfor %}
+
+        <h3 class="resume-title">{{ t.education }}</h3>
         {% for education in data.education %}
         <div class="resume-item">
-          <h4>{{ education['degree'] }} {% if education['specialization'] %} with specialization in {{ education['specialization'] }} {% endif %}</h4>
+          <h4>{{ education['degree'] }} {% if education['specialization'] %} {{ t.specialization }} {{ education['specialization'] }} {% endif %}</h4>
           <h5>{{ education['duration'] }}</h5>
           <p><em>{{ education['university'] }}, {{ education['location'] }}</em></p>
-          <h6>{{ education['thesis'] }}</h6>
+          <h6 class="resume-group">{{ education['thesis_type'] }}:
+            {% if education['thesis_link'] %}<a href="{{ education['thesis_link'] }}" target="_blank">{{ education['thesis'] }}</a>{% else %}{{ education['thesis'] }}{% endif %}
+          </h6>
+          {% if education['tools'] %}<p class="resume-tools"><em>{{ education['tools'] }}</em></p>{% endif %}
+          {% if education['description'] %}
+          <ul>
+            {% for point in education['description'] %}
+            <li>{{ point }}</li>
+            {% endfor %}
+          </ul>
+          {% endif %}
+        </div><!-- End Resume Item -->
+        {% endfor %}
+
+        <h3 class="resume-title">{{ t.further_projects }}</h3>
+        {% for project in data.projects %}
+        <div class="resume-item">
+          <h4>{{ project['title'] }}</h4>
+          <p class="resume-tools"><em>{{ project['tools'] }}</em></p>
+          <ul>
+            {% for point in project['description'] %}
+            <li>{{ point }}</li>
+            {% endfor %}
+          </ul>
         </div><!-- End Resume Item -->
         {% endfor %}
 
         
-        <h3 class="resume-title">Certifications</h3>
+        <h3 class="resume-title">{{ t.certifications }}</h3>
         <div class="resume-item">
           <ul>
           {% for certification in data.certifications %}
-            <li><a href="{{ certification['link'] }}"><strong>{{ certification['name'] }}</strong> ({{ certification['provider'] }})</a> - {{ certification['date'] }}</li>
+            {% if certification['link'] %}
+            <li><a href="{{ certification['link'] }}" target="_blank"><strong>{{ certification['name'] }}</strong> ({{ certification['provider'] }})</a> - {{ certification['date'] }}</li>
+            {% else %}
+            <li><strong>{{ certification['name'] }}</strong> ({{ certification['provider'] }}) - {{ certification['date'] }}</li>
+            {% endif %}
           {% endfor %}
           </ul>
         </div>
@@ -221,34 +281,34 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Skills</h2>
-        <p>Highlighting the core technical competencies and expertise.</p>
+        <h2>{{ t.skills_title }}</h2>
+        <p>{{ t.skills_intro }}</p>
       </div><!-- End Section Title -->
     
       <div class="container" data-aos="fade-up" data-aos-delay="100">
     
-        <div class="row skills-content skills-animation">
-    
+        <div class="row skills-content">
+
           <div class="col-lg-6">
-            {% for skill in skills_l %}
-            <div class="progress">
-              <span class="skill"><span>{{ skill['Skills'] }}</span> <i class="val">{{ skill['Proficiency'] }}%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="{{ skill['Proficiency'] }}" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+            {% for group in data.skill_groups[:3] %}
+            <div class="skill-group">
+              <h4>{{ group['name'] }}</h4>
+              <p>{{ group['skills'] }}</p>
             </div><!-- End Skills Item -->
             {% endfor %}
           </div>
-    
+
           <div class="col-lg-6">
-            {% for skill in skills_r %}
-            <div class="progress">
-              <span class="skill"><span>{{ skill['Skills'] }}</span> <i class="val">{{ skill['Proficiency'] }}%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="{{ skill['Proficiency'] }}" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+            {% for group in data.skill_groups[3:] %}
+            <div class="skill-group">
+              <h4>{{ group['name'] }}</h4>
+              <p>{{ group['skills'] }}</p>
             </div><!-- End Skills Item -->
             {% endfor %}
+            <div class="skill-group">
+              <h4>{{ t.languages }}</h4>
+              <p>{% for language in data.languages %}{{ language['name'] }} ({{ language['proficiency'] }}){% if not loop.last %}, {% endif %}{% endfor %}</p>
+            </div><!-- End Languages -->
           </div>
         </div>
       </div>
@@ -259,7 +319,7 @@
 
     <!-- Section Title -->
     <div class="container section-title" data-aos="fade-up">
-      <h2>Portfolio</h2>
+      <h2>{{ t.portfolio_title }}</h2>
       <!-- <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p> -->
     </div><!-- End Section Title -->
 
@@ -268,11 +328,11 @@
       <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
 
         <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-          <li data-filter="*" class="filter-active">All</li>
+          <li data-filter="*" class="filter-active">{{ t.filter_all }}</li>
           <!-- <li data-filter=".filter-app">App</li> -->
-          <li data-filter=".filter-projects">Projects</li>
+          <li data-filter=".filter-projects">{{ t.filter_projects }}</li>
           <!-- <li data-filter=".filter-branding">Branding</li> -->
-          <li data-filter=".filter-content">Content</li>
+          <li data-filter=".filter-content">{{ t.filter_content }}</li>
         </ul><!-- End Portfolio Filters -->
 
         <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
@@ -280,12 +340,20 @@
           <!-- Portfolio Item -->
           <div class="col-lg-4 col-md-6 portfolio-item isotope-item {{ portfolio['category'] }}">
             <div class="portfolio-content h-100">
-              <img src="{{ portfolio['thumbnail'] }}" class="img-fluid" alt="">
+              {% if portfolio['thumbnail_missing'] %}
+              <div class="portfolio-placeholder">{{ portfolio['placeholder_text'] or t.image_soon }}</div>
+              {% else %}
+              <img src="{{ portfolio['thumbnail'] }}" class="img-fluid" alt="{{ portfolio['title'] }}">
+              {% endif %}
               <div class="portfolio-info">
                 <h4>{{ portfolio['title'] }}</h4>
                 <p>{{ portfolio['description'] }}</p>
+                {% if not portfolio['thumbnail_missing'] %}
                 <a href="{% if portfolio['video'] %} {{ portfolio['video'] }} {% else %} {{ portfolio['thumbnail'] }} {% endif %}" title="{{ portfolio['title'] }}" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                <a href="{{ portfolio['link'] }}" title="Go to..." target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                {% endif %}
+                {% if not portfolio['link_missing'] %}
+                <a href="{{ portfolio['link'] }}{% if portfolio['link'].endswith('.pdf') %}#toolbar=0{% endif %}" title="{{ t.open_link }}" target="_blank" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                {% endif %}
               </div>
             </div>
           </div><!-- End Portfolio Item -->
@@ -334,6 +402,14 @@
 
   <!-- Main JS File -->
   <script src="{{ url_for('static', filename = '/js/main.js') }}"></script>
+  <script>
+    // Keep the current section when switching language
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        if (location.hash) a.href = a.href.split('#')[0] + location.hash;
+      });
+    });
+  </script>
 
 </body>
 
